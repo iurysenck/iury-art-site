@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "id": "rio",
+      "title": "RIO.",
+      "url": "https://www.behance.net/gallery/124162717/RIO",
+      "image": "imgs/portfolio/rio.webp",
+      "category": "photography"
+    },
+    {
+      "id": "cancao",
+      "title": "Uma Canção Sua",
+      "url": "https://www.behance.net/gallery/124292043/Plataforma-Uma-Cancao-Sua",
+      "image": "imgs/portfolio/cancao.png",
+      "category": "branding"
+    },
+    {
+      "id": "smile",
+      "title": "Smile",
+      "url": "https://www.behance.net/gallery/124153307/Smile",
+      "image": "imgs/portfolio/smile.webp",
+      "category": "design"
+    },
+    {
+      "id": "livre",
+      "title": "Livre",
+      "url": "https://www.behance.net/gallery/124152825/Corpo-em-Poesia-Livre",
+      "image": "imgs/portfolio/livre.webp",
+      "category": "photography"
+    },
+    {
+      "id": "narcisos",
+      "title": "Narcisos",
+      "url": "https://www.behance.net/gallery/124160831/Narcisos",
+      "image": "imgs/portfolio/narcisos.webp",
+      "category": "shoot"
+    },
+    {
+      "id": "stream",
+      "title": "Stream",
+      "url": "https://www.behance.net/gallery/219338981/stream",
+      "image": "imgs/portfolio/stream.jpg",
+      "category": "digital_design"
+    }
+  ]
+}
